@@ -1,0 +1,66 @@
+{
+  "categories": [
+    { "id": "wm", "title": "Washing Machine", "type": "sub" },
+    { "id": "ref", "title": "Refrigerator", "type": "main" },
+    { "id": "dishwasher", "title": "Dishwasher", "type": "strip" },
+    { "id": "microwave", "title": "Microwave Ovens", "type": "strip" },
+    { "id": "vc", "title": "Vacuum Cleaners", "type": "sub" }
+  ],
+  "products": [
+    { 
+      "id": 1, 
+      "code": "GR-B267DBM3",
+      "name": "Side by Side Refrigerator, Smart Inverter Compressor, Black.....",
+      "categoryId": "ref", 
+      "image": "/images/refrigerator.png",
+      "price": "DH 10,000",
+      "originalPrice": "WAS DH 12,000",
+      "priceNote": "SAVE UPTO DH 2,000",
+      "isOffer": true
+    },
+    { 
+      "id": 2, 
+      "code": "GR-B267DBM3",
+      "name": "Side by Side Refrigerator, Smart Inverter Compressor, Black.....",
+      "categoryId": "ref", 
+      "image": "/images/refrigerator.png",
+      "price": "DH 10,000",
+      "originalPrice": "WAS DH 12,000",
+      "priceNote": "SAVE UPTO DH 2,000",
+      "isOffer": true
+    },
+    { 
+      "id": 3, 
+      "code": "GR-B267DBM3",
+      "name": "Side by Side Refrigerator, Smart Inverter Compressor, Black.....",
+      "categoryId": "ref", 
+      "image": "/images/refrigerator.png",
+      "price": "DH 10,000",
+      "originalPrice": "WAS DH 12,000",
+      "priceNote": "SAVE UPTO DH 2,000",
+      "isOffer": true
+    },
+    { 
+      "id": 4, 
+      "code": "GR-B267DBM3",
+      "name": "Side by Side Refrigerator, Smart Inverter Compressor, Black.....",
+      "categoryId": "wm", 
+      "image": "/images/refrigerator.png",
+      "price": "DH 10,000",
+      "originalPrice": "WAS DH 12,000",
+      "priceNote": "SAVE UPTO DH 2,000",
+      "isOffer": true
+    },
+    { 
+      "id": 5, 
+      "code": "GR-B267DBM3",
+      "name": "Side by Side Refrigerator, Smart Inverter Compressor, Black.....",
+      "categoryId": "wm", 
+      "image": "/images/refrigerator.png",
+      "price": "DH 10,000",
+      "originalPrice": "WAS DH 12,000",
+      "priceNote": "SAVE UPTO DH 2,000",
+      "isOffer": true
+    }
+  ]
+}

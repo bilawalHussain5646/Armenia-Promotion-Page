@@ -1,0 +1,117 @@
+@font-face {
+  font-family: 'LGEI Headline';
+  src: url('./assets/fonts/LGEIHeadline-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LGEI Headline';
+  src: url('./assets/fonts/LGEIHeadline-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LGEI Headline';
+  src: url('./assets/fonts/LGEIHeadline-Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LGEI Headline';
+  src: url('./assets/fonts/LGEIHeadline-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --font-family: 'LGEI Headline', sans-serif !important;
+  --color-text: #213547;
+  --color-bg: #ffffff; /* Changed from #f3f2ee to white */
+  --color-primary-bg: #f3e5f5;
+  --color-secondary-bg: #e1bee7;
+  --color-accent: #ba68c8;
+}
+
+* {
+  font-family: 'LGEI Headline', sans-serif !important;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow-x: hidden;
+  padding-bottom: 100px;
+}
+
+.contentBoxContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 1401px) {
+  .contentBoxContainer {
+    padding: 0;
+  }
+}
+
+/* Section Spacing */
+.top-section {
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .top-section {
+    margin-bottom: 0;
+  }
+}
+
+.categories-section {
+  margin-bottom: 40px;
+}
+
+.categories-section.no-products-visible {
+  margin-bottom: 100px;
+}
+
+@media (max-width: 768px) {
+  .categories-section {
+    margin-bottom: 0;
+  }
+  .categories-section.no-products-visible {
+    margin-bottom: 60px;
+  }
+}
+
+.products-section {
+  margin-top: 40px;
+  scroll-margin-top: 70px; /* Estimated Sticky nav height (~60px) + 10px */
+}
+
+@media (max-width: 768px) {
+  .products-section {
+    margin-top: 0;
+  }
+}
+
+/* Visibility Helpers */
+@media (min-width: 768px) {
+  .d-md-none {
+    display: none !important;
+  }
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+

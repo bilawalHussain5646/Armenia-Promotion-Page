@@ -1,0 +1,122 @@
+.main-grid-outer {
+  position: relative;
+  width: 100%;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas: 
+    "a1 a2 a3"
+    "a1 a4 a5";
+  gap: 10px;
+  margin-top: 20px;
+  width: 100%;
+  height: calc((100vw * 5 / 14) + 100px); 
+  max-height: 600px; 
+}
+
+.grid-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  transition: transform 0.3s ease;
+  height: 100%;
+  min-height: 0;
+}
+
+.grid-area-1 { grid-area: a1; }
+.grid-area-2 { grid-area: a2; }
+.grid-area-3 { grid-area: a3; }
+.grid-area-4 { grid-area: a4; }
+.grid-area-5 { grid-area: a5; }
+
+/* Desktop/Tablet: only show first 5; others in strip */
+@media (min-width: 768px) {
+  .grid-item:nth-child(n+6) {
+    display: none;
+  }
+}
+
+.grid-nav-btn {
+  display: none !important;
+}
+
+/* MOBILE SPECIFIC OVERRIDES */
+@media (max-width: 767px) {
+  .main-grid {
+    gap: 8px;
+    margin-top: 15px;
+    /* Removing grid-template overrides to inherit desktop layout */
+  }
+
+  .grid-item:nth-child(n+6) {
+    display: none;
+  }
+
+  .grid-item {
+    border-radius: 12px;
+  }
+
+  .grid-item h2 {
+    display: none;
+  }
+}
+
+/* GENERAL ITEM STYLES */
+.category-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+  transition: transform 0.5s ease;
+}
+
+.grid-item:hover .category-bg-image {
+  transform: scale(1.08);
+}
+
+.category-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.5));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  padding: 8px; /* Slightly tighter for 3-col */
+}
+
+.grid-item h2 {
+  color: white;
+  font-size: clamp(0.9rem, 1.8vw, 1.4rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+  pointer-events: none;
+  line-height: 1.1;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  max-width: 95%; /* Prevent touching edges */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.grid-area-1 h2 {
+  font-size: clamp(1.4rem, 4vw, 2.8rem);
+}
+
+.active-category-box {
+  outline: 6px solid var(--color-accent);
+  outline-offset: -6px;
+}

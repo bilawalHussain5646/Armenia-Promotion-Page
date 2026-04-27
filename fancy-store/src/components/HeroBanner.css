@@ -1,0 +1,72 @@
+.hero-banner {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  /* Lock to 1400x500 ratio on desktop */
+  aspect-ratio: 1400 / 500;
+}
+
+.hero-banner picture,
+.hero-banner-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.explore-btn {
+  position: absolute;
+  bottom: 10%;
+  left: 6%;
+  background: #a50034; /* LG Red */
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.explore-btn:hover {
+  background: #c0003b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 1399px) {
+  .hero-banner {
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-banner {
+    margin-top: 0;
+    margin-bottom: 0;
+    aspect-ratio: auto;
+  }
+  .explore-btn {
+    top: 35%;
+    left: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    padding: 8px 24px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .explore-btn:hover {
+    transform: translate(-50%, -50%) translateY(-2px);
+  }
+}
