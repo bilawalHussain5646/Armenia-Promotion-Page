@@ -72,12 +72,6 @@ class LoginRequest(BaseModel):
     username: str
     password: str
 
-# Auth
-@asgi_app.post("/api/login")
-async def login(req: LoginRequest):
-    if req.username == "admin" and req.password == "123456":
-        return {"token": "fake-admin-token", "status": "success"}
-    raise HTTPException(status_code=401, detail="Invalid credentials")
 
 @asgi_app.options("/api/login")
 async def login_options():
